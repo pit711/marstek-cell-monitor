@@ -1,10 +1,6 @@
 # Marstek Venus E – Cell Monitor
 
-Single-file HTML dashboard for live monitoring of all 16 cell voltages of a **Marstek Venus E** LiFePO4 battery via **Home Assistant**. No build step, no server, no cloud – just open the HTML file in a browser.
-
-## Disclaimer
-
-This project is not affiliated with, endorsed by, or associated with Marstek Energy Technology. Marstek and Venus are trademarks of their respective owners. Home Assistant is a trademark of Nabu Casa, Inc. This is an independent community project for interoperability purposes.
+Single-file HTML dashboard for live monitoring of all 16 cell voltages of a **Marstek Venus E** LiFePO4 battery via **Home Assistant**. No build step, no server, no cloud – open the HTML file in a browser.
 
 Bilingual UI: **Deutsch / English** (switchable in the setup wizard and in the dashboard header).
 
@@ -12,6 +8,10 @@ Bilingual UI: **Deutsch / English** (switchable in the setup wizard and in the d
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/711it)
 [![PayPal](https://img.shields.io/badge/PayPal-tip-00457C?logo=paypal&logoColor=white)](https://paypal.me/711IT)
+
+## Disclaimer
+
+This project is not affiliated with, endorsed by, or associated with Marstek Energy Technology. Marstek and Venus are trademarks of their respective owners. Home Assistant is a trademark of Nabu Casa, Inc. This is an independent community project for interoperability purposes.
 
 ## Features
 
@@ -52,7 +52,7 @@ Bilingual UI: **Deutsch / English** (switchable in the setup wizard and in the d
 1. Download `marstek-zellen-monitor.html`
 2. Open it in any modern browser (Chrome, Firefox, Edge, Safari)
 3. On first launch the setup wizard appears – pick language, enter HA URL + token, click *Connect & Save*
-4. Done. The dashboard reconnects automatically on page reload or network drops.
+4. The dashboard reconnects automatically on page reload or network drops.
 
 The configuration is stored in `localStorage` under the keys `marstek_zellen_config` and `marstek_zellen_lang`. Click **⚙ Setup** in the header to reset.
 
@@ -72,13 +72,9 @@ The dashboard expects 16 sensors matching `{prefix}{1..16}_spannung`. If your HA
 
 **Security Note:** Your Home Assistant access token is stored in your browser's localStorage (unencrypted). Only use this tool in a trusted, private browser context. Consider using sessionStorage or clearing localStorage when done.
 
-## Screenshots
-
-Setup wizard and dashboard run in any modern browser – no installation required.
-
 ## Support
 
-This project is free and open-source. If it's useful to you, a small tip keeps it going:
+This project is free and open-source. Tips:
 
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
