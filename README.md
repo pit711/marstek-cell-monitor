@@ -50,7 +50,7 @@ This project is not affiliated with, endorsed by, or associated with Marstek Ene
 ## Usage
 
 1. Download `marstek-zellen-monitor.html`
-2. Open it in any modern browser (Chrome, Firefox, Edge, Safari)
+2. Open it in a browser (Chrome, Firefox, Edge, Safari)
 3. On first launch the setup wizard appears – pick language, enter HA URL + token, click *Connect & Save*
 4. The dashboard reconnects automatically on page reload or network drops.
 
@@ -66,7 +66,7 @@ The dashboard expects 16 sensors matching `{prefix}{1..16}_spannung`. If your HA
 
 - Token and URL are stored **exclusively** in your browser's localStorage
 - No telemetry, no analytics, no external servers beyond the Chart.js CDN
-- The file can be self-hosted or used fully offline (just vendor Chart.js locally)
+- The file can be self-hosted or used fully offline (vendor Chart.js locally)
 
 **Note:** Chart.js is loaded once from cdn.jsdelivr.net. Your IP address may be disclosed to this CDN provider. For full GDPR compliance, you can download Chart.js and host it locally.
 
@@ -76,8 +76,8 @@ The dashboard expects 16 sensors matching `{prefix}{1..16}_spannung`. If your HA
 
 This project is free and open-source. Tips:
 
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
 
 ## License
 
